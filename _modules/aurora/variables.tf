@@ -76,3 +76,9 @@ variable "enable_vpn_access" {
   type        = bool
   default     = false
 }
+
+variable "enable_http_endpoint" {
+  description = "Enables the RDS Data API (HTTP endpoint) on the cluster."
+  type        = bool
+  default     = false
+}

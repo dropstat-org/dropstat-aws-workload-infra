@@ -70,6 +70,8 @@ module "aurora" {
 
   snapshot_identifier = var.snapshot_identifier
 
+  enable_http_endpoint = var.enable_http_endpoint
+
   storage_encrypted    = true
   skip_final_snapshot  = var.skip_final_snapshot
   deletion_protection  = var.deletion_protection
